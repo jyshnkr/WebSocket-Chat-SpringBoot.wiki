@@ -1,1 +1,1 @@
-WebSocket-Chat-SpringBoot Application
+# WebSocket Chat Application
