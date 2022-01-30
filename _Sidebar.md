@@ -1,4 +1,4 @@
 # Contents
 1. [Introduction](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki)
-   - 1. [What is WebSocket?](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/WebSocket)
+- A. [What is WebSocket?](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/WebSocket)
 2. [Pre-Requisites](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Pre-Requisites)
