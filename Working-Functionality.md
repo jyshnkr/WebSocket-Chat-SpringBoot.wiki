@@ -1,1 +1,1 @@
-Please take a look at the [PDF]() or [PPT]() to have a better understanding of Application working.
+Please take a look at the [PDF](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/blob/main/Documentation/APDF_FINALPROJ_PPT.pdf) or download [PPT](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/blob/main/Documentation/APDF_FINALPROJ_PPT.pptx) to get a better understanding of Application working.
