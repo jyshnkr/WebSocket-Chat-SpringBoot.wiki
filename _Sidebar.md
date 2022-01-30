@@ -5,3 +5,4 @@
 3. [Instructions](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Instructions)
    - [Installation](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Installation)
    - [Run the Project](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Running-the-Project)
+4. [Working Functionality](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Working-Functionality)
