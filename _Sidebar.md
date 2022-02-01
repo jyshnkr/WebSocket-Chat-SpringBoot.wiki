@@ -5,7 +5,7 @@
    - [WebSocket Lifecycle](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/WebSocket-Lifecycle)
 2. [Pre-Requisites](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Pre-Requisites)
 3. [UML Schematic Design](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/UML-Schematic-Diagram)
-4. [Working Functionality](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Working-Functionality)
+4. [Working Functionality](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Working-Mechanism)
 5. [Instructions](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Instructions)
    - [Installation](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Installation)
    - [Run the Project](https://github.com/jyshnkr/WebSocket-Chat-SpringBoot/wiki/Running-the-Project)
